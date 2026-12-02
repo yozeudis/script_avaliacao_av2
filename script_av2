@@ -325,3 +325,14 @@ SELECT * FROM comentario;
 
 -- 10. Testar tabela noticia_tag
 SELECT * FROM noticia_tag;
+
+SELECT
+    u.nome,
+    j.registro_profissional,
+    j.especialidade
+FROM
+    jornalista j
+INNER JOIN 
+ usuario u
+ ON j.fk_usuario = u.id_usuario
+ORDER BY j.registro_profissional DESC;
