@@ -336,3 +336,16 @@ INNER JOIN
  usuario u
  ON j.fk_usuario = u.id_usuario
 ORDER BY j.registro_profissional DESC;
+
+
+SELECT
+   n.titulo,
+   n.categoria,
+   u.nome
+FROM
+   noticia n
+INNER JOIN
+   usuario u
+ON n.id_usuario = u.fk_noticia
+
+ORDER BY n.titulo ASC;
